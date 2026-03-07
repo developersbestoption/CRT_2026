@@ -40,3 +40,9 @@ button{
 .nav h1{
     font-family: Helvetica, sans-serif;
 }
+img{
+    height:250px;
+    width:600px;
+    border:15px white;
+}
+
